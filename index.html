@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Responsive Website</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo"><a href="#"><img src="logo.png" alt=""></a></div>
+    <nav class="nav">
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308" alt="Hero Image">
+      <div class="hero-text">
+        <h1>Welcome to BlueWave Solutions</h1>
+       
+      </div>
+    </section>
+    <section id="about" class="about-section">
+      <h2>About Us</h2>
+      <p>
+        We offer modern web solutions and design beautiful, user-friendly websites. Our team is committed to providing excellent digital experiences for all customers.
+      </p>
+    </section>
+    <section class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=facearea&w=400&q=80" alt="Nature 1">
+        <h2>Web Design</h2>
+        <p>Crafting beautiful and functional webpages tailored for your brand and audience</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=facearea&w=400&q=80" alt="Nature 2">
+        <h2>SEO Services</h2>
+        <p>Optimize your site for top search rankings and drive organic traffic to your business.</p>
+      </div>
+      <div class="card">
+        <img src="
+data:image/jpeg;base64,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        " alt="Nature 3">
+        <h2>Mobile Solutions</h2>
+        <p>Deliver seamless experiences across all devices with responsive mobile-first development.</p>
+      </div>
+    </section>
+    <section id="services" class="services-section">
+      <h2>Our Services</h2>
+      <ul>
+        <li>Website Design and Development</li>
+        <li>Responsive Web Layouts</li>
+        <li>UI/UX Consulting</li>
+        <li>Performance Optimization</li>
+      </ul>
+    </section>
+    <section id="contact" class="contact-section">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2025 Simple Responsive Website. All rights reserved.</p>
+  </footer>
+</body>
+</html>
